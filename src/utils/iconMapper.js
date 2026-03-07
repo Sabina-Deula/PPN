@@ -5,19 +5,20 @@ import {
   Facebook, Twitter, Instagram, Linkedin, Youtube,
   Home, Cpu, Globe, Server, Shield, Cloud, Database,
   Code, Wifi, Smartphone, Cctv, Zap, BarChart,
-  Menu, X, Search, ChevronDown, ArrowRight,
-  CheckCircle, Users, Award, Headphones, DollarSign,
+  Menu, X, Search, ChevronDown, ArrowRight,Check,
+  CheckCircle, Users, Award, Headphones, DollarSign, Fingerprint, Droplets, TrafficCone, Sprout, 
+  Megaphone, Palette, ShoppingCart,
   // Homepage specific icons
   Play, Target, Rocket, Lightbulb,
-  TrendingUp, Briefcase, Settings as SettingsIcon,
+  TrendingUp, Briefcase,Settings, Settings as SettingsIcon,
   Star, ThumbsUp, ShieldCheck,
   Code2, ServerIcon, CpuIcon, GlobeIcon,
-  Building, Factory, School, Truck,
+  Building,Building2, Factory, School, Truck,
   Layers, Package, Box, HardDrive,
   Battery, WifiOff, Bluetooth, Radio,
   Camera, Video, Mic, Volume2,
   Maximize2, Pause, Eye, EyeOff,
-  Lock, Unlock, Bell, MessageCircle,
+  Lock, Unlock, Bell, MessageCircle,Activity,LineChart,
   Calendar, FileText, HelpCircle,
   Download, Upload, Share, Bookmark, Heart,
   Monitor, Tablet, Printer, Mouse, Keyboard, Router ,Folder, Send
@@ -46,6 +47,7 @@ export const iconMap = {
   globe: Globe,
   server: Server,
   shield: Shield,
+  security: Shield,
   cloud: Cloud,
   database: Database,
   code: Code,
@@ -54,6 +56,8 @@ export const iconMap = {
   cctv: Cctv,
   zap: Zap,
   barChart: BarChart,
+  analytics: BarChart,
+  linechart: LineChart,
   
   // UI Elements
   menu: Menu,
@@ -63,11 +67,22 @@ export const iconMap = {
   arrowRight: ArrowRight,
   
   // Company Icons
+  check: Check,
   checkCircle: CheckCircle,
   users: Users,
   award: Award,
   headphones: Headphones,
+  support: Headphones,
   dollarSign: DollarSign,
+  fingerprint: Fingerprint,
+  droplets: Droplets,
+  trafficcone: TrafficCone,
+  megaphone: Megaphone,
+  sprout: Sprout,
+  palette: Palette,
+  shoppingcart: ShoppingCart,
+  iot:Settings,
+  consulting:HelpCircle,
   
   // Homepage specific icons
   play: Play,
@@ -76,6 +91,7 @@ export const iconMap = {
   lightbulb: Lightbulb,
   trendingUp: TrendingUp,
   briefcase: Briefcase,
+  customize:Settings,
   settings: SettingsIcon,
   star: Star,
   thumbsUp: ThumbsUp,
@@ -86,6 +102,7 @@ export const iconMap = {
   globeIcon: GlobeIcon,
   
   // Business & Infrastructure
+   building2:Building2,
   building: Building,
   factory: Factory,
   school: School,
@@ -121,8 +138,10 @@ export const iconMap = {
   calendar: Calendar,
   fileText: FileText,
   helpCircle: HelpCircle,
+  other: HelpCircle,
   
   // Actions
+  activity:Activity,
   download: Download,
   upload: Upload,
   share: Share,
@@ -173,5 +192,7 @@ export {
   // Export homepage icons too
   Play, Target, Rocket, Lightbulb,
   TrendingUp, Briefcase, SettingsIcon,
-  Star, ThumbsUp,Folder, Send
+  Star, ThumbsUp,Folder, Send,Activity,LineChart,Fingerprint, Droplets, TrafficCone, Sprout,
+  Megaphone, Palette, ShoppingCart,
 };
+

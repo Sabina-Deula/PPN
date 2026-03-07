@@ -504,3 +504,112 @@ export const AppConstants = {
 };
 
 export default AppConstants;
+
+
+// Application configuration and constants
+export const APP_CONFIG = {
+
+  contactPhone: '+977 98XXXXXXXX',
+  responseTime: '24 hours',
+  primaryColor: '#00D9B5',
+  email: 'info@parivartanprabidhi.com',
+  address: 'Kathmandu, Nepal'
+};
+
+export const CONTACT_METHODS = {
+  WHATSAPP: 'whatsapp',
+  PHONE: 'phone',
+  EMAIL: 'email'
+};
+
+export const DEMO_TYPES = {
+  LIVE: 'live',
+  VIDEO: 'video'
+};
+
+export const ANIMATION_CLASSES = {
+  fadeIn: 'fade-in',
+  slideIn: 'slide-in'
+};
+
+
+
+
+export const UI_TEXTS = {
+  hero: {
+    badge: 'Industry 4.0 Ready',
+    title: 'IoT Solutions for the ',
+    titleAccent: 'Future',
+    subtitle: 'Transform your business with cutting-edge IoT technology. From smart automation to industrial-grade solutions, we connect your devices to unlock unprecedented efficiency.',
+    primaryButton: 'Watch Demo',
+    secondaryButton: 'Explore Solutions'
+  },
+  sections: {
+    solutions: {
+      title: 'Our ',
+      titleAccent: 'IoT Solutions',
+      subtitle: 'Comprehensive IoT platforms tailored for your industry'
+    },
+    applications: {
+      title: 'Industry ',
+      titleAccent: 'Applications',
+      subtitle: 'Proven solutions across multiple sectors'
+    }
+  },
+  cta: {
+    title: 'Ready to Transform Your Business?',
+    subtitle: 'Join leading companies leveraging IoT technology for unprecedented growth',
+    primaryButton: 'Schedule Consultation',
+    secondaryButton: 'Contact Sales'
+  },
+  buttons: {
+    learnMore: 'Learn More',
+    viewTech: 'View Technology'
+  },
+  labels: {
+    performanceMetrics: 'Performance Metrics',
+    technologyStack: 'Technology Stack'
+  }
+};
+
+export const ANIMATIONS = {
+  float: 'float 6s ease-in-out infinite',
+  pulse: 'pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+  glow: 'glow 3s ease-in-out infinite',
+  slideUp: 'slideUp 0.8s ease forwards',
+  fadeIn: 'fadeIn 1s ease forwards'
+};
+
+export const BREAKPOINTS = {
+  mobile: '640px',
+  tablet: '1024px',
+  desktop: '1280px'
+};
+
+
+
+// App-level configuration and constants
+
+
+export const SEO_DATA = {
+  title: "Pariwartan Prabidhi Nepal - IoT Products & Digital Services",
+  description: "Smart IoT hardware and digital services including PAD vending machines, attendance systems, water sensors, traffic lights, irrigation systems, and complete digital solutions.",
+  keywords: "IoT, digital marketing, web development, app development, graphics design, SEO, e-commerce, animation, Nepal",
+};
+
+export const CATEGORY_INFO = {
+  iot: {
+    title: "IoT Products",
+    description: "Smart hardware solutions for modern businesses and industries",
+    badge: "IoT Hardware",
+    badgeColor: "blue-400",
+    icon: "cpu",
+  },
+  digital: {
+    title: "Digital Services",
+    description: "Complete digital solutions to grow your online presence",
+    badge: "Digital Services",
+    badgeColor: "lime-400",
+    icon: "globe",
+  }
+};

@@ -31,3 +31,26 @@ export const companyInfo = {
   teamSize: "50+",
   projectsCompleted: "500+"
 };
+
+// SEO and page metadata
+export const REQUEST_DEMO_METADATA = {
+  title: 'Request a Demo - Parivartan Prabidhi Nepal',
+  description: 'Schedule a live demo or request a video demonstration of our IT and IoT solutions.',
+  keywords: 'demo, IT solutions, IoT, technology demonstration, Nepal tech',
+  ogImage: '/images/demo-og.jpg'
+};
+
+export const PAGE_TEXTS = {
+  requestDemo: {
+    heroTitle: 'Request a Demo',
+    heroSubtitle: 'Choose your preferred way to explore our IT and IoT solutions',
+    formTitle: 'Your Information',
+    formSubtitle: "We'll reach out to you shortly",
+    optionsTitle: 'How would you like to see our solutions?',
+    whyTitle: 'Why Parivartan Prabidhi?',
+    successTitle: 'Request Submitted!',
+    successText: 'Thank you for your interest. We\'ll contact you within {time} via {method}.',
+    immediateHelp: 'Need immediate assistance?',
+    disclaimer: 'We typically respond within {time}. Your information is secure and will only be used to contact you about our services.'
+  }
+};

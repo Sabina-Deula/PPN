@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { Info } from '../data/maindata';
 import { getIcon } from '../utils/iconMapper';
 import LOGO from '../assets/logo.png';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   const { mainNavbar, topNavbar } = Info;
@@ -56,14 +57,15 @@ const Navbar = () => {
         <div className="flex items-center justify-between">
           
           {/* Logo - Slightly smaller */}
-          <div className="flex items-center space-x-2">
-            <img 
-              src={LOGO} 
-              alt="Logo" 
-              className="h-13 w-auto rounded-full object-cover" 
-            />
-           
-          </div>
+         <div className="flex items-center space-x-2">
+  <Link to="/" className="cursor-pointer">
+    <img 
+      src={LOGO} 
+      alt="Logo" 
+      className="h-13 w-auto rounded-full object-cover hover:opacity-80 transition-opacity" 
+    />
+  </Link>
+</div>
 
           {/* Desktop Navigation - Same UI but tighter */}
           <div className="hidden lg:flex items-center space-x-1">

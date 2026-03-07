@@ -5,7 +5,8 @@ import { services, iotSolutions, stats, technologies, testimonials, clientLogos 
 import { heroData, aboutData, portfolioData, teamData } from '../data/maindata'; 
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
-import BG_VIDEO from '../assets/bg.mp4';
+import {Link} from 'react-router-dom';
+import RequestDemoButton from '../components/ui/RequestDemoButton';
 
 const Homepage = () => {
   const [email, setEmail] = useState('');
@@ -39,35 +40,8 @@ const Homepage = () => {
   const projectImages = [project1Image, project2Image, project3Image];
 
   return (
-    <>
-      {/* Video Background - COVERS ONLY HOMEPAGE */}
-      <div className="fixed inset-0 z-0 overflow-hidden">
-        <video
-          ref={videoRef}
-          autoPlay
-          muted
-          loop
-          playsInline
-          className="absolute w-full h-full object-cover"
-          onLoadedData={() => setIsVideoLoaded(true)}
-          poster="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1974&auto=format&fit=crop"
-        >
-          <source src={BG_VIDEO} type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-        
-        {/* Darker Overlay */}
-        <div className="absolute inset-0 bg-black/75"></div>
-        
-        {!isVideoLoaded && (
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="text-white">Loading...</div>
-          </div>
-        )}
-      </div>
-      
-     
-      <div className="relative z-10">
+    <>  
+           <div className="relative z-10">
         {/* Hero Section */}
        <section className="relative text-white overflow-hidden min-h-[90vh] flex items-center">
   <div className="absolute inset-0 bg-gradient-to-br from-blue-900/20 via-gray-900/30 to-emerald-900/20 " />
@@ -93,10 +67,9 @@ const Homepage = () => {
           <Button size="lg" className="bg-blue-500 hover:bg-blue-600 text-white px-8 py-6 text-lg rounded-xl shadow-lg">
             Start Your Project <Icon name="arrowRight" className="ml-2 h-5 w-5" />
           </Button>
-          <Button size="lg" variant="outline" className="border-white/50 text-white hover:bg-white/10 px-8 py-6 text-lg rounded-xl backdrop-blur-sm">
-            <Icon name="play" className="mr-2 h-5 w-5" />
-            Watch Demo
-          </Button>
+
+              <RequestDemoButton /> 
+        
         </div>
         
         <div className="flex flex-wrap gap-6">
